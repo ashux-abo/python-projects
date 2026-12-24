@@ -1,8 +1,5 @@
 import turtle
 
-
-import utils.transport
-import utils.session
 t = turtle.Turtle();
 turtle.colormode(255) 
 
